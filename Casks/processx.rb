@@ -1,6 +1,6 @@
 cask "processx" do
-  version "1.2.7"
-  sha256 "6e09b6504308525fd6ca3f5ccc704ece588a8fbc4817b9c45fc6ea1714d40769"
+  version "1.2.8"
+  sha256 "5a5706df1fa5ecf2c9bc4a148336b79500456000ea5905723f513569bd73d722"
 
   url "https://github.com/avantigroupai/ProcessX/releases/download/v#{version}/ProcessX-#{version}-universal.dmg"
   name "ProcessX"
